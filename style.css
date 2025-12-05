@@ -1,0 +1,26 @@
+body {
+  display: grid;
+  grid-template-columns: 200px 300px 1fr;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar on the left */
+.sidebar {
+  background: #1e1e1e;
+  color: white;
+  padding: 15px;
+}
+
+/* Instructions panel */
+.instructions {
+  background: #f5f5f5;
+  padding: 15px;
+  border-right: 1px solid #ccc;
+}
+
+/* Main content area */
+.main {
+  padding: 20px;
+}
